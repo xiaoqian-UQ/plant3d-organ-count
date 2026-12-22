@@ -1,0 +1,6 @@
+{
+  "classes": [
+    {"letter": "P", "name": "Pod", "color": [0, 200, 0]},
+    {"letter": "F", "name": "Flower", "color": [255, 0, 200]}
+  ]
+}

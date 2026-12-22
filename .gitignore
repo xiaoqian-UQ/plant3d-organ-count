@@ -1,0 +1,22 @@
+# data and large outputs are never committed (dataset access: DATA_ACCESS.md)
+data/
+dataset/
+outputs/
+runs/
+work/
+*.ply
+*.jpg
+*.jpeg
+*.png
+*.npz
+*.pt
+*.onnx
+*.tar.gz
+env_colmap/
+.ultralytics/
+__pycache__/
+*.pyc
+.DS_Store
+
+# logos used in the README
+!assets/logos/*.png

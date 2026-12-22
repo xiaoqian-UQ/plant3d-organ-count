@@ -1,0 +1,39 @@
+{
+  "note": "Chickpea, final detector chickpea_ft1.pt. One parameter set for all three batches; clustering parameters selected by grid search against manual counts (count3d.py tune / tune_global.py).",
+  "classes": {
+    "1": "Pod",
+    "2": "Flower"
+  },
+  "backprojection": {
+    "source": "pc",
+    "voxel_size": 0.002,
+    "zbuffer_cell": 4,
+    "depth_tolerance": 0.006,
+    "minimum_mask_points": 3
+  },
+  "soil_filter": {
+    "margin": 0.015,
+    "search_above_turntable": [
+      0.08,
+      0.3
+    ],
+    "bin": 0.002,
+    "smooth_bins": 5
+  },
+  "clustering": {
+    "Pod": {
+      "eps": 0.004,
+      "score_threshold": 0.5,
+      "minimum_mask_points": 3,
+      "minimum_views": 3,
+      "maximum_spread": 1.0
+    },
+    "Flower": {
+      "eps": 0.006,
+      "score_threshold": 0.3,
+      "minimum_mask_points": 10,
+      "minimum_views": 4,
+      "maximum_spread": 1.0
+    }
+  }
+}
