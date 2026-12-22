@@ -1,0 +1,11 @@
+# Detection, counting and traits (Python 3.10; versions used for the published results in comments).
+# Install PyTorch for your CUDA first: https://pytorch.org/get-started/locally/
+torch>=2.4               # 2.6.0+cu124
+ultralytics>=8.4.95      # 8.4.216 (YOLO26 needs 8.4.x; the chickpea models were trained with 8.4.95)
+numpy>=1.26              # 2.2.6
+scipy>=1.11              # 1.15.3
+scikit-learn>=1.4        # 1.7.2 (DBSCAN)
+pycocotools>=2.0.7       # 2.0.11
+pillow>=10               # 12.3.0
+opencv-python>=4.8       # installed with ultralytics; used by detection/finetune/build_dataset.py
+# optional: anthropic     (detection/finetune/label_with_api.py)
